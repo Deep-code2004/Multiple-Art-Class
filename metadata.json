@@ -1,0 +1,7 @@
+{
+  "name": "Multiple Art Class - Portfolio Website",
+  "description": "A vibrant, professional portfolio and lead-generation website for Multiple Art Class by Mona Mam, featuring course details, student testimonials, and an interactive AI Art Spark generator.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
